@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xclusive-interiors.vercel.app/sitemap.xml

@@ -1,0 +1,12 @@
+# Local factory state and reference analysis (not part of the published site)
+.website-factory/
+.website-recreation/
+.freebuff/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Vercel local link
+.vercel/
