@@ -10,3 +10,6 @@ Thumbs.db
 
 # Vercel local link
 .vercel/
+
+.vercel
+.env*
